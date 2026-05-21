@@ -1,4 +1,4 @@
-# Fresh Start Cleaning Co. Website
+# Z&D Fresh Spaces Website
 
 This is a static website for a cleaning business. You can open `index.html` directly in a browser, or upload the folder to a static host such as Netlify, Vercel, GitHub Pages, or your web host.
 
@@ -6,10 +6,11 @@ This is a static website for a cleaning business. You can open `index.html` dire
 
 Update these placeholders in `index.html` and `script.js`:
 
-- Business name: `Fresh Start Cleaning Co.`
-- Phone: `(555) 010-1420` and `+1555010142`
-- Email: `hello@freshstartcleaning.example`
-- Service area: `Your City and nearby neighborhoods`
+- Business name: `Z&D Fresh Spaces.`
+- Phone: `(414) 651-0342` and `+4146004584`
+- Email: `info.zdcleaning@gmail.com`
+- Service area: `Milwaukee, Brookfield, Elm Grove, New Berlin, West Allis, Greenfield, Oak Creek, Franklin, South Milwaukee,
+Cudahy`
 - Starting prices, if needed
 
 ## QR code

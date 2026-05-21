@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Make a QR Code | Fresh Start Cleaning Co.</title>
+    <meta name="description" content="Generate a QR code for your cleaning business website." />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body class="qr-page">
+    <main class="qr-panel">
+      <p class="eyebrow">QR sharing helper</p>
+      <h1>Make a QR code for your website.</h1>
+      <p class="small-note">
+        After you publish the site, paste the public website link here. The QR
+        image uses a free QR image endpoint, so it needs internet access.
+      </p>
+      <form id="qrForm">
+        <label>
+          Public website URL
+          <input
+            name="url"
+            type="url"
+            placeholder="https://your-cleaning-business.com"
+            required
+          />
+        </label>
+        <button class="button primary" type="submit">Generate QR Code</button>
+      </form>
+      <div class="qr-output">
+        <p class="form-status" id="qrStatus" role="status" aria-live="polite"></p>
+        <img id="qrImage" alt="" hidden />
+        <a class="button secondary" id="qrDownload" href="#" download="cleaning-business-qr.png" hidden>
+          Download QR Code
+        </a>
+        <a href="index.html">Back to website</a>
+      </div>
+    </main>
+  </body>
+</html>
